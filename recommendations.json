@@ -1,0 +1,37 @@
+{
+  "angry": {
+    "song": "https://www.youtube.com/watch?v=kXYiU_JCYtU",
+    "video": "https://www.youtube.com/watch?v=inpok4MKVLM",
+    "joke": "Why don't scientists trust atoms? Because they make up everything!"
+  },
+  "disgust": {
+    "song": "https://www.youtube.com/watch?v=r5yaoMjaAmE",
+    "video": "https://www.youtube.com/watch?v=I1IQDj0xTXc",
+    "joke": "Parallel lines have so much in common… it’s a shame they’ll never meet."
+  },
+  "fear": {
+    "song": "https://www.youtube.com/watch?v=mWRsgZuwf_8",
+    "video": "https://www.youtube.com/watch?v=UNQhuFL6CWg",
+    "joke": "Why don’t skeletons fight each other? They don’t have the guts."
+  },
+  "happy": {
+    "song": "https://www.youtube.com/watch?v=ZbZSe6N_BXs",
+    "video": "https://www.youtube.com/watch?v=y6Sxv-sUYtM",
+    "joke": "Why did the scarecrow win an award? Because he was outstanding in his field!"
+  },
+  "neutral": {
+    "song": "https://www.youtube.com/watch?v=QDYfEBY9NM4",
+    "video": "https://www.youtube.com/watch?v=1ZYbU82GVz4",
+    "joke": "I'm reading a book on anti-gravity. It's impossible to put down!"
+  },
+  "sad": {
+    "song": "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
+    "video": "https://www.youtube.com/watch?v=a18py61_F_w",
+    "joke": "I would tell you a construction joke, but I'm still working on it."
+  },
+  "surprise": {
+    "song": "https://www.youtube.com/watch?v=wDjeBNv6ip0",
+    "video": "https://www.youtube.com/watch?v=QWzYaZDK-qY",
+    "joke": "Did you hear about the mathematician who’s afraid of negative numbers? He’ll stop at nothing to avoid them!"
+  }
+}
